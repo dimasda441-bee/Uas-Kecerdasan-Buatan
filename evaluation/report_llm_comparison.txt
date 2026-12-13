@@ -1,0 +1,46 @@
+=== Klasik (TF-IDF) ===
+              precision    recall  f1-score   support
+
+     negatif     0.8333    0.7143    0.7692         7
+      netral     0.4545    0.7143    0.5556         7
+     positif     0.9535    0.8913    0.9213        46
+
+    accuracy                         0.8500        60
+   macro avg     0.7471    0.7733    0.7487        60
+weighted avg     0.8813    0.8500    0.8609        60
+
+
+=== LLM zero_shot (gagal: 0/60) ===
+              precision    recall  f1-score   support
+
+     negatif     0.5833    1.0000    0.7368         7
+      netral     0.3333    0.1429    0.2000         7
+     positif     0.9556    0.9348    0.9451        46
+
+    accuracy                         0.8500        60
+   macro avg     0.6241    0.6925    0.6273        60
+weighted avg     0.8395    0.8500    0.8338        60
+
+
+=== LLM few_shot (gagal: 0/60) ===
+              precision    recall  f1-score   support
+
+     negatif     0.6364    1.0000    0.7778         7
+      netral     0.2857    0.2857    0.2857         7
+     positif     0.9762    0.8913    0.9318        46
+
+    accuracy                         0.8333        60
+   macro avg     0.6328    0.7257    0.6651        60
+weighted avg     0.8560    0.8333    0.8385        60
+
+
+=== LLM cot (gagal: 0/60) ===
+              precision    recall  f1-score   support
+
+     negatif     0.5833    1.0000    0.7368         7
+      netral     0.5000    0.1429    0.2222         7
+     positif     0.9565    0.9565    0.9565        46
+
+    accuracy                         0.8667        60
+   macro avg     0.6800    0.6998    0.6385        60
+weighted avg     0.8597    0.8667    0.8452        60

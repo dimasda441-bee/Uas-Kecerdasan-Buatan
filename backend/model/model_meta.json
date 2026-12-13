@@ -1,0 +1,9 @@
+{
+  "classes": [
+    "negatif",
+    "netral",
+    "positif"
+  ],
+  "algorithm": "LogisticRegression",
+  "val_macro_f1": 0.6766
+}

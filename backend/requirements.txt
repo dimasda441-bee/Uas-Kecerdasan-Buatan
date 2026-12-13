@@ -1,0 +1,17 @@
+# Core
+flask==3.0.3
+flask-cors==5.0.0
+python-dotenv==1.0.1
+
+# NLP & ML
+pandas==2.2.2
+numpy==2.2.6
+scikit-learn==1.7.2
+Sastrawi==1.0.1
+
+# LLM
+groq>=0.11.0
+
+# Evaluation / plot
+matplotlib==3.9.2
+seaborn==0.13.2

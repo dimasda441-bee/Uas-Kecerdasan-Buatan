@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+
+# Data (dataset mentah tidak di-commit; unduh dari tautan di README)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Model artifacts
+backend/model/*.pkl
+backend/model/*.joblib
+
+# Logs
+*.log
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Flutter / Dart
+android_app/.dart_tool/
+android_app/build/
+android_app/.flutter-plugins
+android_app/.flutter-plugins-dependencies
+android_app/.packages
+android_app/.pub-cache/
+android_app/*.iml
+android_app/.idea/
+android_app/android/.gradle/
+android_app/android/local.properties
+android_app/android/key.properties
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -5,6 +5,7 @@ class PredictionResult {
   final String? label; // positif | netral | negatif
   final double? confidence; // untuk model klasik
   final String? reasoning; // untuk LLM CoT
+  final String? cleanText; // hasil preprocessing model klasik
   final Map<String, double>? scores; // probabilitas tiap kelas
   final String? error;
 
@@ -14,6 +15,7 @@ class PredictionResult {
     this.label,
     this.confidence,
     this.reasoning,
+    this.cleanText,
     this.scores,
     this.error,
   });
@@ -32,6 +34,7 @@ class PredictionResult {
       label: json['label']?.toString(),
       confidence: (json['confidence'] as num?)?.toDouble(),
       reasoning: json['reasoning']?.toString(),
+      cleanText: json['clean_text']?.toString(),
       scores: scores,
       error: json['error']?.toString(),
     );

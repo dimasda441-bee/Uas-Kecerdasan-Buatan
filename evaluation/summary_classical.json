@@ -1,7 +1,7 @@
 {
   "algorithm": "LogisticRegression",
-  "val_macro_f1": 0.6766,
-  "test_macro_f1": 0.6881,
+  "val_macro_f1": 0.6778,
+  "test_macro_f1": 0.6851,
   "n_train": 59116,
   "n_test": 10433
 }

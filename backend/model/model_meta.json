@@ -5,5 +5,5 @@
     "positif"
   ],
   "algorithm": "LogisticRegression",
-  "val_macro_f1": 0.6766
+  "val_macro_f1": 0.6778
 }

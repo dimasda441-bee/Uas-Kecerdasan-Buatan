@@ -28,11 +28,11 @@
 - Pilih terbaik via macro-F1 validasi
 
 ## Slide 7 — Integrasi LLM
-- Groq API (gpt-oss-120b), temperature 0
+- Gemini API (gemini-3.5-flash-lite), temperature 0
 - 3 prompt dibandingkan; parsing label & alasan
 
 ## Slide 8 — Arsitektur Sistem
-- Android (Flutter) → REST API (Flask) → model klasik + Groq
+- Android (Flutter) → REST API (Flask) → model klasik + Gemini
 - Diagram alur request/response
 
 ## Slide 9 — Hasil Evaluasi

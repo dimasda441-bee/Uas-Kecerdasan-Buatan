@@ -28,6 +28,18 @@ Pemilik toko/developer sulit memantau ribuan ulasan pelanggan secara manual. Sis
 membantu mengklasifikasikan sentimen otomatis sekaligus menunjukkan metode mana
 (model klasik vs LLM) yang paling akurat.
 
+### Perbandingan dengan solusi sejenis
+
+| | Proyek ini | [Zahra dkk. (2026)](https://arxiv.org/abs/2605.03439) | [Google Cloud Natural Language](https://docs.cloud.google.com/natural-language/docs/languages) |
+|---|---|---|---|
+| Bentuk | Aplikasi Android + REST API | Aplikasi web (Gradio) | API komersial |
+| Metode | TF-IDF dan LLM (3 prompt) | TF-IDF dan fine-tuning IndoBERT | Model bawaan Google |
+| Alasan di balik label | Ada (prompt role + CoT) | Tidak disebut di abstrak | Tidak ada |
+| Banding antar metode di aplikasi | Ada | Tidak disebut di abstrak | Tidak ada |
+
+Penelitian Zahra dkk. juga memakai ulasan Tokopedia, tetapi dataset dan pembagian datanya
+berbeda, sehingga angka akurasinya tidak bisa dibandingkan langsung dengan proyek ini.
+
 ## Dataset
 
 - **Sumber:** Kaggle — *Tokopedia Reviews* oleh `potatokat`
@@ -152,9 +164,8 @@ curl -X POST http://localhost:5000/api/predict -H "Content-Type: application/jso
 
 - Split **stratified** train/validation/test.
 - Model klasik: bandingkan 3 classifier pada validasi (macro-F1), pilih terbaik, uji pada test.
-- Metrik: **Accuracy, Precision, Recall, F1** (macro) + confusion matrix + kurva.
+- Metrik: **Accuracy, Precision, Recall, F1** (macro) + confusion matrix.
 - LLM: dijalankan pada **test set yang sama**, dihitung metrik yang sama untuk tiap prompt.
-- Penilaian kualitatif terstruktur untuk keluaran LLM (kebenaran label, kualitas alasan, kepatuhan format).
 
 ## Hasil
 

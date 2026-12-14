@@ -169,17 +169,18 @@ curl -X POST http://localhost:5000/api/predict -H "Content-Type: application/jso
 
 ## Hasil
 
-Dataset: Tokopedia Reviews. Evaluasi pada 60 sampel test (stratified), LLM = Gemini `gemini-3.5-flash-lite`.
+Dataset: Tokopedia Reviews. Evaluasi pada 100 sampel test (stratified), LLM = Gemini `gemini-3.5-flash-lite`.
 
 | Metode | Accuracy | Precision (macro) | Recall (macro) | F1 (macro) |
 |--------|----------|------------------|----------------|------------|
-| Model Klasik (TF-IDF) | 0.833 | 0.723 | 0.726 | **0.705** |
-| LLM zero-shot | 0.850 | 0.624 | 0.693 | 0.627 |
-| LLM few-shot | 0.833 | 0.633 | 0.726 | 0.665 |
-| LLM role + CoT | **0.867** | 0.680 | 0.700 | 0.639 |
+| Model Klasik (TF-IDF) | 0.820 | 0.672 | 0.711 | **0.681** |
+| LLM zero-shot | 0.830 | 0.561 | 0.645 | 0.577 |
+| LLM few-shot | 0.800 | 0.568 | 0.655 | 0.595 |
+| LLM role + CoT | **0.840** | 0.570 | 0.649 | 0.586 |
 
 Model klasik unggul pada **macro-F1** (lebih seimbang antar kelas), sedangkan
-prompt **CoT** memberi **akurasi** keseluruhan tertinggi. Detail: `evaluation/comparison.csv`,
+prompt **CoT** memberi **akurasi** keseluruhan tertinggi. Selisih akurasi antar metode kecil
+pada 100 sampel, dan kelas netral paling sulit untuk semua metode LLM. Detail: `evaluation/comparison.csv`,
 `comparison_bar.png`, dan confusion matrix per metode.
 
 ## Keterbatasan & Rencana Pengembangan

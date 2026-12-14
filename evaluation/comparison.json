@@ -1,30 +1,30 @@
 [
   {
-    "accuracy": 0.8333,
-    "precision_macro": 0.7234,
-    "recall_macro": 0.7257,
-    "f1_macro": 0.7048,
+    "accuracy": 0.82,
+    "precision_macro": 0.6715,
+    "recall_macro": 0.7105,
+    "f1_macro": 0.6809,
     "method": "Klasik (TF-IDF)"
   },
   {
-    "accuracy": 0.85,
-    "precision_macro": 0.6241,
-    "recall_macro": 0.6925,
-    "f1_macro": 0.6273,
+    "accuracy": 0.83,
+    "precision_macro": 0.5611,
+    "recall_macro": 0.6447,
+    "f1_macro": 0.577,
     "method": "LLM zero_shot"
   },
   {
-    "accuracy": 0.8333,
-    "precision_macro": 0.6328,
-    "recall_macro": 0.7257,
-    "f1_macro": 0.6651,
+    "accuracy": 0.8,
+    "precision_macro": 0.5676,
+    "recall_macro": 0.655,
+    "f1_macro": 0.5952,
     "method": "LLM few_shot"
   },
   {
-    "accuracy": 0.8667,
-    "precision_macro": 0.68,
-    "recall_macro": 0.6998,
-    "f1_macro": 0.6385,
+    "accuracy": 0.84,
+    "precision_macro": 0.57,
+    "recall_macro": 0.6491,
+    "f1_macro": 0.5863,
     "method": "LLM cot"
   }
 ]

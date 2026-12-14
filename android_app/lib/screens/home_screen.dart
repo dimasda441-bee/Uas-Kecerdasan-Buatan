@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -726,7 +724,7 @@ class _Backdrop extends StatelessWidget {
   }
 }
 
-/// Liquid glass: blur latar, kilau diagonal, tepi terang, bayangan luar.
+/// Kesan kaca: kilau diagonal, tepi terang, bayangan luar.
 /// Hanya untuk bar yang melayang, bukan kartu konten.
 class _Glass extends StatelessWidget {
   final Widget child;
@@ -758,23 +756,18 @@ class _Glass extends StatelessWidget {
           ),
         ],
       ),
-      child: ClipRRect(
-        borderRadius: borderRadius,
-        child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: 24, sigmaY: 24),
-          child: DecoratedBox(
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-                colors: [white(0.75), white(0.3), white(0.55)],
-              ),
-              borderRadius: borderRadius,
-              border: Border.all(color: Colors.white, width: 1.5),
-            ),
-            child: Padding(padding: padding, child: child),
+      // Tanpa BackdropFilter: blur dihitung ulang tiap frame dan berat di HP.
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: [white(0.97), white(0.88), white(0.94)],
           ),
+          borderRadius: borderRadius,
+          border: Border.all(color: Colors.white, width: 1.5),
         ),
+        child: Padding(padding: padding, child: child),
       ),
     );
   }

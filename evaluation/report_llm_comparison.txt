@@ -1,13 +1,13 @@
 === Klasik (TF-IDF) ===
               precision    recall  f1-score   support
 
-     negatif     0.8333    0.7143    0.7692         7
-      netral     0.4545    0.7143    0.5556         7
+     negatif     0.8000    0.5714    0.6667         7
+      netral     0.4167    0.7143    0.5263         7
      positif     0.9535    0.8913    0.9213        46
 
-    accuracy                         0.8500        60
-   macro avg     0.7471    0.7733    0.7487        60
-weighted avg     0.8813    0.8500    0.8609        60
+    accuracy                         0.8333        60
+   macro avg     0.7234    0.7257    0.7048        60
+weighted avg     0.8730    0.8333    0.8455        60
 
 
 === LLM zero_shot (gagal: 0/60) ===

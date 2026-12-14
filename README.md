@@ -173,7 +173,7 @@ Dataset: Tokopedia Reviews. Evaluasi pada 60 sampel test (stratified), LLM = Gem
 
 | Metode | Accuracy | Precision (macro) | Recall (macro) | F1 (macro) |
 |--------|----------|------------------|----------------|------------|
-| Model Klasik (TF-IDF) | 0.850 | 0.747 | 0.773 | **0.749** |
+| Model Klasik (TF-IDF) | 0.833 | 0.723 | 0.726 | **0.705** |
 | LLM zero-shot | 0.850 | 0.624 | 0.693 | 0.627 |
 | LLM few-shot | 0.833 | 0.633 | 0.726 | 0.665 |
 | LLM role + CoT | **0.867** | 0.680 | 0.700 | 0.639 |
